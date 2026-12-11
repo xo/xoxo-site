@@ -1,0 +1,24 @@
+# Decisions
+
+Every decision of this project is a file in this folder, one for each decision,
+named by its number and its title. This table is the index. Find the number
+here, then open the file.
+
+Each file opens with its status. "Decided" means a maintainer chose it.
+"Proposed" means an agent suggested it and no maintainer has confirmed it.
+"Open" means nobody has chosen yet. A decision that changes an earlier one says
+so in its status, as "Amends D1", and the earlier one says it back, as "Amended
+by D3". Read the status before the decision.
+
+A new decision gets the next number and a file of its own, named
+`D<nnn>-<title>.md` with the number in three digits. Add its row here.
+`scripts/check-repo.mjs` fails when a decision has no row or a row is wrong.
+
+| #                                                                          | Decision                                                     | Status   |
+| -------------------------------------------------------------------------- | ------------------------------------------------------------ | -------- |
+| [D1](D001-every-xo-repository-is-set-up-for-coding-agents-the-same-way.md) | Every xo repository is set up for coding agents the same way | Decided  |
+| [D2](D002-the-site-is-one-static-page-and-its-sites-are-one-file.md)       | The site is one static page, and its sites are one file      | Decided  |
+| [D3](D003-the-page-loads-nothing-from-another-host-and-has-no-script.md)   | The page loads nothing from another host and has no script   | Proposed |
+| [D4](D004-the-page-is-made-to-be-found.md)                                 | The page is made to be found                                 | Proposed |
+| [D5](D005-every-link-to-another-host-opens-in-a-new-tab.md)                | Every link to another host opens in a new tab                | Decided  |
+| [D6](D006-the-site-is-at-https-xoxo-sh-on-github-pages.md)                 | The site is at https://xoxo.sh on GitHub Pages               | Decided  |

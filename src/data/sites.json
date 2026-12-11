@@ -1,0 +1,101 @@
+{
+    "title": "Open-source Go developer tools",
+    "lead": "Command-line tools and Go libraries for databases, browsers, graphics, documents and more. Each one has its own documentation site.",
+    "groups": [
+        {
+            "id": "databases",
+            "title": "Databases",
+            "sites": [
+                {
+                    "name": "usql",
+                    "url": "https://usql.app",
+                    "description": "A universal command-line client for SQL databases."
+                },
+                {
+                    "name": "dbtpl",
+                    "url": "https://dbtpl.xoxo.sh",
+                    "description": "A command-line tool that writes idiomatic Go code for SQL databases, including PostgreSQL, MySQL, SQLite, Oracle and Microsoft SQL Server."
+                },
+                {
+                    "name": "dbimp",
+                    "url": "https://dbimp.xoxo.sh",
+                    "description": "Go database/sql drivers for databases that you query over HTTP. Standard library only."
+                },
+                {
+                    "name": "dbmeta",
+                    "url": "https://dbmeta.xoxo.sh",
+                    "description": "Database metadata in Go."
+                }
+            ]
+        },
+        {
+            "id": "browser-automation",
+            "title": "Browser automation",
+            "sites": [
+                {
+                    "name": "chromedp",
+                    "url": "https://chromedp.dev",
+                    "description": "Drive Chrome from Go over the Chrome DevTools Protocol. Automate a browser, scrape pages, run tests, and make screenshots and PDFs."
+                }
+            ]
+        },
+        {
+            "id": "graphics-and-documents",
+            "title": "Graphics and documents",
+            "sites": [
+                {
+                    "name": "zuzu",
+                    "url": "https://zuzu.xoxo.sh",
+                    "description": "Draw charts and diagrams from Vega, Vega-Lite, Mermaid and Graphviz DOT as SVG or PNG. Pure Go, with no cgo, browser or JavaScript runtime."
+                },
+                {
+                    "name": "okage",
+                    "url": "https://okage.xoxo.sh",
+                    "description": "Pure Go 2D graphics. Render SVG and Lottie, write PDF, and lay out text and TeX math."
+                },
+                {
+                    "name": "ivy",
+                    "url": "https://ivy.xoxo.sh",
+                    "description": "Render Word, Excel, PowerPoint, PDF and EPUB files to images and PDF, for previews and thumbnails. Pure Go, with no cgo."
+                }
+            ]
+        },
+        {
+            "id": "shell-and-command-line",
+            "title": "Shell and command line",
+            "sites": [
+                {
+                    "name": "hail",
+                    "url": "https://hail.xoxo.sh",
+                    "description": "A Unix shell in pure Go. It runs bash scripts and can replace bash at the terminal. It also builds with TinyGo and for WebAssembly."
+                },
+                {
+                    "name": "ox",
+                    "url": "https://ox.xoxo.sh",
+                    "description": "A Go and TinyGo library for command-line flags, arguments and subcommands, with shell completion and config files."
+                },
+                {
+                    "name": "rline",
+                    "url": "https://rline.xoxo.sh",
+                    "description": "A readline library in pure Go, with Emacs and vi modes, history, completion, syntax highlighting and inputrc support."
+                }
+            ]
+        },
+        {
+            "id": "parsing-and-files",
+            "title": "Parsing and files",
+            "sites": [
+                {
+                    "name": "transit",
+                    "url": "https://transit.xoxo.sh",
+                    "description": "A pure Go port of tree-sitter, with no cgo. It parses incrementally, runs queries, and includes a parser generator and grammars."
+                },
+                {
+                    "name": "magic",
+                    "url": "https://magic.xoxo.sh",
+                    "description": "A pure Go port of libmagic and binwalk-ng. It detects file and MIME types and extracts embedded files, with no cgo."
+                }
+            ]
+        }
+    ]
+}
