@@ -22,3 +22,4 @@ A new decision gets the next number and a file of its own, named
 | [D4](D004-the-page-is-made-to-be-found.md)                                 | The page is made to be found                                 | Proposed |
 | [D5](D005-every-link-to-another-host-opens-in-a-new-tab.md)                | Every link to another host opens in a new tab                | Decided  |
 | [D6](D006-the-site-is-at-https-xoxo-sh-on-github-pages.md)                 | The site is at https://xoxo.sh on GitHub Pages               | Decided  |
+| [D7](D007-a-site-has-a-card-only-when-it-answers.md)                       | A site has a card only when it answers                       | Decided  |

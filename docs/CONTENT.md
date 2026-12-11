@@ -40,6 +40,13 @@ social networks all read that file (D2).
    record come from the infrastructure repository of the maintainers, and the
    site must answer before the card is added.
 
+## A site that is not ready
+
+A card is shown only when its site serves real content ([D7](decisions/D007-a-site-has-a-card-only-when-it-answers.md)).
+Keep the entry in `pending` in `src/data/sites.json`, with its `group` and a
+`note`. Nothing reads `pending`. When the site is ready, move the entry back into
+its group, delete `group` and `note`, and follow "Add a site".
+
 ## Change or remove a site
 
 Edit or delete its entry, then run the same three commands. A removed site has no

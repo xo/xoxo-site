@@ -12,11 +12,6 @@
                     "description": "A universal command-line client for SQL databases."
                 },
                 {
-                    "name": "dbtpl",
-                    "url": "https://dbtpl.xoxo.sh",
-                    "description": "A command-line tool that writes idiomatic Go code for SQL databases, including PostgreSQL, MySQL, SQLite, Oracle and Microsoft SQL Server."
-                },
-                {
                     "name": "dbimp",
                     "url": "https://dbimp.xoxo.sh",
                     "description": "Go database/sql drivers for databases that you query over HTTP. Standard library only."
@@ -96,6 +91,15 @@
                     "description": "A pure Go port of libmagic and binwalk-ng. It detects file and MIME types and extracts embedded files, with no cgo."
                 }
             ]
+        }
+    ],
+    "pending": [
+        {
+            "group": "databases",
+            "name": "dbtpl",
+            "url": "https://dbtpl.xoxo.sh",
+            "description": "A command-line tool that writes idiomatic Go code for SQL databases, including PostgreSQL, MySQL, SQLite, Oracle and Microsoft SQL Server.",
+            "note": "Not shown until https://dbtpl.xoxo.sh serves the real site. Move this entry back into its group, without group and note, then see docs/CONTENT.md."
         }
     ]
 }
