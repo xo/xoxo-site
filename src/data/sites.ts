@@ -3,12 +3,16 @@ import raw from "./sites.json";
 
 export type Site = {
   name: string;
+  // What the card shows as its title, when it is shorter than the name: "examples" for "chromedp/examples".
+  title?: string;
   url: string;
   description?: string;
   // The file in public/logos/, for a project that has a logo.
   logo?: string;
   // "wordmark": the logo has the name in it, so it takes the place of the title of the card.
   // "mark": the logo is a symbol only. It floats at the top right, next to the title.
+  // Whose logo it is, when it is not the logo of this project: "usql" for the icon on the card of dburl.
+  logoName?: string;
   logoStyle?: "wordmark" | "mark";
 };
 

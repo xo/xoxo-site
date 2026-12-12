@@ -10,7 +10,13 @@ import sharp from "sharp";
 
 const root = new URL("..", import.meta.url);
 const data = JSON.parse(await readFile(new URL("src/data/sites.json", root), "utf8"));
-const withLogo = data.groups.flatMap((group) => group.sites).filter((site) => site.logo);
+// One tile for each logo owner: the icon of usql on the card of dburl is the usql logo again.
+const withLogo = [];
+for (const site of data.groups.flatMap((group) => group.sites)) {
+  const owner = site.logoName ?? site.name;
+  if (site.logo && !withLogo.some((other) => (other.logoName ?? other.name) === owner))
+    withLogo.push(site);
+}
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="#0b1220"/>

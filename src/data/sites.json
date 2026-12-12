@@ -45,11 +45,13 @@
                 },
                 {
                     "name": "chromedp/examples",
+                    "title": "examples",
                     "url": "https://chromedp.dev/guides/examples/",
                     "description": "Example programs for chromedp: scraping, screenshots, PDFs, network interception, forms and iframes."
                 },
                 {
                     "name": "chromedp/cdproto",
+                    "title": "cdproto",
                     "url": "https://pkg.go.dev/github.com/chromedp/cdproto",
                     "description": "Go types, commands and events for every Chrome DevTools Protocol domain. chromedp uses them."
                 }
@@ -63,27 +65,42 @@
                 {
                     "name": "dburl",
                     "url": "https://pkg.go.dev/github.com/xo/dburl",
-                    "description": "Turns URL style database connection strings into database/sql DSNs. It uses only the standard library."
+                    "description": "Turns URL style database connection strings into database/sql DSNs. It uses only the standard library.",
+                    "logo": "usql-icon.svg",
+                    "logoStyle": "mark",
+                    "logoName": "usql"
                 },
                 {
                     "name": "dbimp",
                     "url": "https://dbimp.xoxo.sh",
-                    "description": "Go database/sql drivers for databases that you query over HTTP. Standard library only."
+                    "description": "Go database/sql drivers for databases that you query over HTTP. Standard library only.",
+                    "logo": "usql-icon.svg",
+                    "logoStyle": "mark",
+                    "logoName": "usql"
                 },
                 {
                     "name": "dbmeta",
                     "url": "https://dbmeta.xoxo.sh",
-                    "description": "Database metadata in Go."
+                    "description": "Database metadata in Go.",
+                    "logo": "usql-icon.svg",
+                    "logoStyle": "mark",
+                    "logoName": "usql"
                 },
                 {
                     "name": "dbfwd",
                     "url": "https://pkg.go.dev/github.com/xo/dbfwd",
-                    "description": "Connects usql, psql and other database clients to databases in Kubernetes, with credentials and port forwarding. A Go package and a command."
+                    "description": "Connects usql, psql and other database clients to databases in Kubernetes, with credentials and port forwarding. A Go package and a command.",
+                    "logo": "usql-icon.svg",
+                    "logoStyle": "mark",
+                    "logoName": "usql"
                 },
                 {
                     "name": "tblfmt",
                     "url": "https://pkg.go.dev/github.com/xo/tblfmt",
-                    "description": "Writes SQL result sets in every psql format, byte for byte, and as JSON and Markdown. A Go package."
+                    "description": "Writes SQL result sets in every psql format, byte for byte, and as JSON and Markdown. A Go package.",
+                    "logo": "usql-icon.svg",
+                    "logoStyle": "mark",
+                    "logoName": "usql"
                 }
             ]
         },
@@ -166,18 +183,29 @@
             "sites": [
                 {
                     "name": "chromedp/headless-shell",
+                    "title": "headless-shell",
                     "url": "https://hub.docker.com/r/chromedp/headless-shell",
-                    "description": "The headless-shell of Chrome for chromedp and the DevTools Protocol, in stable, beta and dev builds."
+                    "description": "The headless-shell of Chrome for chromedp and the DevTools Protocol, in stable, beta and dev builds.",
+                    "logo": "chromedp.svg",
+                    "logoStyle": "mark",
+                    "logoName": "chromedp"
                 },
                 {
                     "name": "usql/usql",
                     "url": "https://hub.docker.com/r/usql/usql",
-                    "description": "The official image of usql."
+                    "description": "The official image of usql.",
+                    "logo": "usql.svg",
+                    "logoStyle": "wordmark",
+                    "logoName": "usql"
                 },
                 {
                     "name": "usql/postgres",
+                    "title": "postgres",
                     "url": "https://hub.docker.com/r/usql/postgres",
-                    "description": "PostgreSQL with a few settings changed to make it easier to test usql."
+                    "description": "PostgreSQL with a few settings changed to make it easier to test usql.",
+                    "logo": "usql-icon.svg",
+                    "logoStyle": "mark",
+                    "logoName": "usql"
                 }
             ]
         },

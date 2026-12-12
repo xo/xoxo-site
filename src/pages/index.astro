@@ -16,8 +16,10 @@ const logoSize = (file: string) => {
   return { width: Math.round(Number(box?.[1])), height: Math.round(Number(box?.[2])) };
 };
 
-// A title in text is about as tall as a wordmark (D11). A long name steps down so that it stays on one line.
-const nameSize = (name: string) => (name.length <= 10 ? "lg" : name.length <= 14 ? "md" : "sm");
+// A title in text is about as tall as a wordmark (D11). A title is 2 rem when it fits on one line, and 1.5 rem when it does not.
+// A mark beside the title leaves less room.
+const nameSize = (title: string, hasMark: boolean) =>
+  title.length <= (hasMark ? 8 : 12) ? "lg" : "md";
 
 // The address that a card shows: the host, and the path when there is one (a package page).
 const shown = (url: string) => {
@@ -81,8 +83,8 @@ const structured = {
                     <img
                       class="mark"
                       src={`/logos/${site.logo}`}
-                      alt={`${site.name} logo`}
-                      title={site.name}
+                      alt={`${site.logoName ?? site.name} logo`}
+                      title={site.logoName ?? site.name}
                       {...logoSize(site.logo)}
                     />
                   )}
@@ -91,12 +93,16 @@ const structured = {
                       <img
                         class="wordmark"
                         src={`/logos/${site.logo}`}
-                        alt={`${site.name} logo`}
-                        title={site.name}
+                        alt={`${site.logoName ?? site.name} logo`}
+                        title={site.logoName ?? site.name}
                         {...logoSize(site.logo)}
                       />
                     ) : (
-                      <span class={`name name-${nameSize(site.name)}`}>{site.name}</span>
+                      <span
+                        class={`name name-${nameSize(site.title ?? site.name, site.logoStyle === "mark")}`}
+                      >
+                        {site.title ?? site.name}
+                      </span>
                     )}
                     <svg
                       class="external"
@@ -116,7 +122,7 @@ const structured = {
                       />
                     </svg>
                   </span>
-                  <span class="host">{shown(site.url)}</span>
+                  <span class="host" set:html={shown(site.url).replaceAll("/", "/<wbr>")} />
                   <span class="description">{site.description}</span>
                   <span class="sr-only">(opens in a new tab)</span>
                 </a>
