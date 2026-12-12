@@ -19,6 +19,11 @@
                     "description": "A Unix shell in pure Go. It runs bash scripts and can replace bash at the terminal. It also builds with TinyGo and for WebAssembly."
                 },
                 {
+                    "name": "dbtpl",
+                    "url": "https://dbtpl.xoxo.sh",
+                    "description": "A command-line tool that writes idiomatic Go code for SQL databases, including PostgreSQL, MySQL, SQLite, Oracle and Microsoft SQL Server."
+                },
+                {
                     "name": "iv",
                     "url": "https://iv.xoxo.sh",
                     "description": "A terminal image viewer for images, PDFs, documents and diagrams. It uses Sixel, Kitty and iTerm2 graphics."
@@ -112,11 +117,6 @@
                     "url": "https://magic.xoxo.sh",
                     "description": "A pure Go port of libmagic and binwalk-ng. It detects file and MIME types and extracts embedded files, with no cgo.",
                     "logo": "magic.svg"
-                },
-                {
-                    "name": "transit",
-                    "url": "https://transit.xoxo.sh",
-                    "description": "A pure Go port of tree-sitter, with no cgo. It parses incrementally, runs queries, and includes a parser generator and grammars."
                 }
             ]
         },
@@ -145,6 +145,11 @@
                     "name": "terminfo",
                     "url": "https://pkg.go.dev/github.com/xo/terminfo",
                     "description": "A terminfo package in pure Go."
+                },
+                {
+                    "name": "transit",
+                    "url": "https://transit.xoxo.sh",
+                    "description": "A pure Go port of tree-sitter, with no cgo. It parses incrementally, runs queries, and includes a parser generator and grammars."
                 }
             ]
         },
@@ -310,13 +315,5 @@
             ]
         }
     ],
-    "pending": [
-        {
-            "group": "databases",
-            "name": "dbtpl",
-            "url": "https://dbtpl.xoxo.sh",
-            "description": "A command-line tool that writes idiomatic Go code for SQL databases, including PostgreSQL, MySQL, SQLite, Oracle and Microsoft SQL Server.",
-            "note": "Not shown until https://dbtpl.xoxo.sh serves the real site. Move this entry back into its group, without group and note, then see docs/CONTENT.md."
-        }
-    ]
+    "pending": []
 }
