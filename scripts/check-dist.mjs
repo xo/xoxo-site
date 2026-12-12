@@ -80,6 +80,20 @@ for (const url of expected) {
   if (!index.includes(`href="${url}"`)) problems.push(`index.html: no link to ${url}`);
 }
 
+// Each logo of the data is a file of the site, and the page shows it.
+for (const group of data.groups) {
+  for (const site of group.sites) {
+    if (!site.logo) continue;
+    if (!index.includes(`src="/logos/${site.logo}"`))
+      problems.push(`index.html: no logo ${site.logo}`);
+    try {
+      await readFile(join(dist, "logos", site.logo));
+    } catch {
+      problems.push(`dist/logos/${site.logo} is not there`);
+    }
+  }
+}
+
 if (problems.length > 0) {
   console.error(problems.join("\n"));
   process.exit(1);

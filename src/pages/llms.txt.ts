@@ -1,14 +1,18 @@
 // The site as Markdown, for agents (D4). It is made from the same file as the
 // page, src/data/sites.json.
 import type { APIRoute } from "astro";
-import data from "../data/sites.json";
+import { data } from "../data/sites";
 
 export const GET: APIRoute = ({ site }) => {
   const lines = [`# xoxo.sh`, "", `> ${data.title}. ${data.lead}`, ""];
   for (const group of data.groups) {
     lines.push(`## ${group.title}`, "");
     for (const entry of group.sites) {
-      lines.push(`- [${entry.name}](${entry.url}): ${entry.description}`);
+      lines.push(
+        entry.description
+          ? `- [${entry.name}](${entry.url}): ${entry.description}`
+          : `- [${entry.name}](${entry.url})`
+      );
     }
     lines.push("");
   }

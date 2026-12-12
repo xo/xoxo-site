@@ -1,9 +1,10 @@
 # Content
 
-The page lists the documentation sites of the Go projects. Everything it shows
-is in `src/data/sites.json`. The page (`src/pages/index.astro`), the structured
-data, `public/llms.txt` (built from `src/pages/llms.txt.ts`) and the picture for
-social networks all read that file (D2).
+The page lists the documentation of the projects: a site where there is one, and
+the package page where there is not. Everything it shows is in
+`src/data/sites.json`. The page (`src/pages/index.astro`), the structured data,
+`public/llms.txt` (built from `src/pages/llms.txt.ts`) and the picture for social
+networks all read that file (D2). `src/data/sites.ts` only gives the file its types.
 
 ## The file
 
@@ -13,27 +14,55 @@ social networks all read that file (D2).
   "lead": "...",
   "groups": [
     {
-      "id": "databases",
-      "title": "Databases",
-      "sites": [{ "name": "usql", "url": "https://usql.app", "description": "..." }]
+      "id": "command-line-tools",
+      "title": "Command Line Tools",
+      "kind": "cards",
+      "sites": [
+        { "name": "usql", "url": "https://usql.app", "description": "...", "logo": "usql.svg" }
+      ]
     }
-  ]
+  ],
+  "pending": []
 }
 ```
 
+- `kind` is `cards` (a card for each site) or `chips` (a short list of names, for
+  the database drivers). A chip has only a `name` and a `url`.
 - `name` is the name of the project, in lowercase. It is the title of the card.
-- `url` is the address of the documentation site, with `https` and no path. The
-  card shows its host.
+  A project of an organization, such as a container image, has the organization
+  first: `usql/postgres`.
+- `url` is where the card goes, with `https`. Use the first of these that the
+  project has (D8):
+  1. its own site, such as `https://ox.xoxo.sh` or `https://usql.app`;
+  2. for a Go package, its page on `https://pkg.go.dev/github.com/<owner>/<name>`;
+  3. for a container image, its page on `https://hub.docker.com/r/<owner>/<name>`;
+  4. for a Rust crate that is not published, its repository.
+
+  The card shows the host and the path, so a package page reads
+  `pkg.go.dev/github.com/xo/dburl`.
+
+- `logo` is optional: the name of a file in `public/logos/`, from the site of the
+  project. Use an SVG that works on a dark and on a light background. The card
+  shows it above the name. Add the file, then run `pnpm run og`: the picture for
+  social networks shows the logos.
 - `description` is one or two short sentences, taken from the description of the
   project and written in plain English. It holds no count of stars, no date and
   no version.
 - A group has an `id` (lowercase, hyphens) and a `title`. A group with one site
   is fine. Order the groups by what a reader looks for first.
 
+## The database drivers
+
+The group "Database Drivers" has a chip for each driver of
+[dbimp](https://dbimp.xoxo.sh): the drivers at `https://dbimp.xoxo.sh/drivers/<name>/`
+and the sister drivers at `https://dbimp.xoxo.sh/sisters/<name>/`, in one list
+in alphabetical order. The pages of the site are listed in
+`https://dbimp.xoxo.sh/sitemap-0.xml`. When dbimp gets a driver, add its chip.
+
 ## Add a site
 
 1. Add the entry to the right group in `src/data/sites.json`.
-2. Run `pnpm run og`. It makes `public/og.png` again, with the new name.
+2. Run `pnpm run og`. It makes `public/og.png` again, with the logos.
 3. Run `bash scripts/precommit.sh`. The check fails when a card does not open in a
    new tab, or when `llms.txt` does not list it.
 4. If the site is at `<name>.xoxo.sh`, the repository, GitHub Pages and the DNS

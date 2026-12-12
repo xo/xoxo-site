@@ -3,7 +3,7 @@
 This repository is the site at `https://xoxo.sh`. It is the front door to the
 documentation sites of the Go tools and libraries in `xo` and `chromedp`. It is
 one static page, built with Astro, in the shape of `chromedp/chromedp-site`
-without Starlight (D2). Every card of the page links to another site, and every
+without Starlight (D2). Every card of the page links to another host, and every
 link opens in a new tab (D5). This file holds the rules that an agent can break
 without noticing. The reasons are in the documents listed below.
 

@@ -1,15 +1,62 @@
 {
-    "title": "Open-source Go developer tools",
-    "lead": "Command-line tools and Go libraries for databases, browsers, graphics, documents and more. Each one has its own documentation site.",
+    "title": "Open-source, cross-platform development tools",
+    "lead": "Command-line tools, libraries, containers and database drivers for databases, browsers, graphics, documents and terminals. Each card opens the documentation of a project.",
     "groups": [
         {
-            "id": "databases",
-            "title": "Databases",
+            "id": "command-line-tools",
+            "title": "Command Line Tools",
+            "kind": "cards",
             "sites": [
                 {
                     "name": "usql",
                     "url": "https://usql.app",
-                    "description": "A universal command-line client for SQL databases."
+                    "description": "A universal command-line client for SQL databases.",
+                    "logo": "usql.svg"
+                },
+                {
+                    "name": "hail",
+                    "url": "https://hail.xoxo.sh",
+                    "description": "A Unix shell in pure Go. It runs bash scripts and can replace bash at the terminal. It also builds with TinyGo and for WebAssembly."
+                },
+                {
+                    "name": "iv",
+                    "url": "https://iv.xoxo.sh",
+                    "description": "A terminal image viewer for images, PDFs, documents and diagrams. It uses Sixel, Kitty and iTerm2 graphics."
+                }
+            ]
+        },
+        {
+            "id": "browser-automation",
+            "title": "Browser Automation (chromedp)",
+            "kind": "cards",
+            "sites": [
+                {
+                    "name": "chromedp",
+                    "url": "https://chromedp.dev",
+                    "description": "Drive Chrome from Go over the Chrome DevTools Protocol. Automate a browser, scrape pages, run tests, and make screenshots and PDFs.",
+                    "logo": "chromedp.svg"
+                },
+                {
+                    "name": "chromedp/examples",
+                    "url": "https://pkg.go.dev/github.com/chromedp/examples",
+                    "description": "Example programs for chromedp: scraping, screenshots, PDFs, network interception, forms and iframes."
+                },
+                {
+                    "name": "chromedp/cdproto",
+                    "url": "https://pkg.go.dev/github.com/chromedp/cdproto",
+                    "description": "Go types, commands and events for every Chrome DevTools Protocol domain. chromedp uses them."
+                }
+            ]
+        },
+        {
+            "id": "database",
+            "title": "Database",
+            "kind": "cards",
+            "sites": [
+                {
+                    "name": "dburl",
+                    "url": "https://pkg.go.dev/github.com/xo/dburl",
+                    "description": "Turns URL style database connection strings into database/sql DSNs. It uses only the standard library."
                 },
                 {
                     "name": "dbimp",
@@ -20,75 +67,245 @@
                     "name": "dbmeta",
                     "url": "https://dbmeta.xoxo.sh",
                     "description": "Database metadata in Go."
+                },
+                {
+                    "name": "dbfwd",
+                    "url": "https://pkg.go.dev/github.com/xo/dbfwd",
+                    "description": "Connects usql, psql and other database clients to databases in Kubernetes, with credentials and port forwarding. A Go package and a command."
+                },
+                {
+                    "name": "tblfmt",
+                    "url": "https://pkg.go.dev/github.com/xo/tblfmt",
+                    "description": "Writes SQL result sets in every psql format, byte for byte, and as JSON and Markdown. A Go package."
                 }
             ]
         },
         {
-            "id": "browser-automation",
-            "title": "Browser automation",
+            "id": "documents-charts-graphics-files",
+            "title": "Documents, Charts, Graphics, Files",
+            "kind": "cards",
             "sites": [
-                {
-                    "name": "chromedp",
-                    "url": "https://chromedp.dev",
-                    "description": "Drive Chrome from Go over the Chrome DevTools Protocol. Automate a browser, scrape pages, run tests, and make screenshots and PDFs."
-                }
-            ]
-        },
-        {
-            "id": "graphics-and-documents",
-            "title": "Graphics and documents",
-            "sites": [
-                {
-                    "name": "zuzu",
-                    "url": "https://zuzu.xoxo.sh",
-                    "description": "Draw charts and diagrams from Vega, Vega-Lite, Mermaid and Graphviz DOT as SVG or PNG. Pure Go, with no cgo, browser or JavaScript runtime."
-                },
-                {
-                    "name": "okage",
-                    "url": "https://okage.xoxo.sh",
-                    "description": "Pure Go 2D graphics. Render SVG and Lottie, write PDF, and lay out text and TeX math."
-                },
                 {
                     "name": "ivy",
                     "url": "https://ivy.xoxo.sh",
                     "description": "Render Word, Excel, PowerPoint, PDF and EPUB files to images and PDF, for previews and thumbnails. Pure Go, with no cgo."
+                },
+                {
+                    "name": "zuzu",
+                    "url": "https://zuzu.xoxo.sh",
+                    "description": "Draw charts and diagrams from Vega, Vega-Lite, Mermaid and Graphviz DOT as SVG or PNG. Pure Go, with no cgo, browser or JavaScript runtime.",
+                    "logo": "zuzu.svg"
+                },
+                {
+                    "name": "okage",
+                    "url": "https://okage.xoxo.sh",
+                    "description": "Pure Go 2D graphics. Render SVG and Lottie, write PDF, and lay out text and TeX math.",
+                    "logo": "okage.svg"
+                },
+                {
+                    "name": "blitz-c",
+                    "url": "https://github.com/xo/blitz-c",
+                    "description": "C bindings for the Blitz HTML renderer, as a Rust crate."
+                },
+                {
+                    "name": "magic",
+                    "url": "https://magic.xoxo.sh",
+                    "description": "A pure Go port of libmagic and binwalk-ng. It detects file and MIME types and extracts embedded files, with no cgo.",
+                    "logo": "magic.svg"
+                },
+                {
+                    "name": "transit",
+                    "url": "https://transit.xoxo.sh",
+                    "description": "A pure Go port of tree-sitter, with no cgo. It parses incrementally, runs queries, and includes a parser generator and grammars."
                 }
             ]
         },
         {
-            "id": "shell-and-command-line",
-            "title": "Shell and command line",
+            "id": "command-line-and-terminal",
+            "title": "Command Line + Terminal",
+            "kind": "cards",
             "sites": [
-                {
-                    "name": "hail",
-                    "url": "https://hail.xoxo.sh",
-                    "description": "A Unix shell in pure Go. It runs bash scripts and can replace bash at the terminal. It also builds with TinyGo and for WebAssembly."
-                },
                 {
                     "name": "ox",
                     "url": "https://ox.xoxo.sh",
-                    "description": "A Go and TinyGo library for command-line flags, arguments and subcommands, with shell completion and config files."
+                    "description": "A Go and TinyGo library for command-line flags, arguments and subcommands, with shell completion and config files.",
+                    "logo": "ox.svg"
                 },
                 {
                     "name": "rline",
                     "url": "https://rline.xoxo.sh",
                     "description": "A readline library in pure Go, with Emacs and vi modes, history, completion, syntax highlighting and inputrc support."
+                },
+                {
+                    "name": "inputrc",
+                    "url": "https://pkg.go.dev/github.com/xo/inputrc",
+                    "description": "A parser for GNU readline inputrc files, in pure Go with only the standard library. It has the readline 8.3 defaults."
+                },
+                {
+                    "name": "terminfo",
+                    "url": "https://pkg.go.dev/github.com/xo/terminfo",
+                    "description": "A terminfo package in pure Go."
                 }
             ]
         },
         {
-            "id": "parsing-and-files",
-            "title": "Parsing and files",
+            "id": "containers",
+            "title": "Containers",
+            "kind": "cards",
             "sites": [
                 {
-                    "name": "transit",
-                    "url": "https://transit.xoxo.sh",
-                    "description": "A pure Go port of tree-sitter, with no cgo. It parses incrementally, runs queries, and includes a parser generator and grammars."
+                    "name": "chromedp/headless-shell",
+                    "url": "https://hub.docker.com/r/chromedp/headless-shell",
+                    "description": "The headless-shell of Chrome for chromedp and the DevTools Protocol, in stable, beta and dev builds."
                 },
                 {
-                    "name": "magic",
-                    "url": "https://magic.xoxo.sh",
-                    "description": "A pure Go port of libmagic and binwalk-ng. It detects file and MIME types and extracts embedded files, with no cgo."
+                    "name": "usql/usql",
+                    "url": "https://hub.docker.com/r/usql/usql",
+                    "description": "The official image of usql."
+                },
+                {
+                    "name": "usql/postgres",
+                    "url": "https://hub.docker.com/r/usql/postgres",
+                    "description": "PostgreSQL with a few settings changed to make it easier to test usql."
+                }
+            ]
+        },
+        {
+            "id": "database-drivers",
+            "title": "Database Drivers",
+            "kind": "chips",
+            "sites": [
+                {
+                    "name": "arangodb",
+                    "url": "https://dbimp.xoxo.sh/drivers/arangodb/"
+                },
+                {
+                    "name": "athena",
+                    "url": "https://dbimp.xoxo.sh/drivers/athena/"
+                },
+                {
+                    "name": "avatica",
+                    "url": "https://dbimp.xoxo.sh/drivers/avatica/"
+                },
+                {
+                    "name": "bigquery",
+                    "url": "https://dbimp.xoxo.sh/drivers/bigquery/"
+                },
+                {
+                    "name": "cassandra",
+                    "url": "https://dbimp.xoxo.sh/sisters/cassandra/"
+                },
+                {
+                    "name": "clickhouse",
+                    "url": "https://dbimp.xoxo.sh/drivers/clickhouse/"
+                },
+                {
+                    "name": "cosmos",
+                    "url": "https://dbimp.xoxo.sh/drivers/cosmos/"
+                },
+                {
+                    "name": "couchbase",
+                    "url": "https://dbimp.xoxo.sh/drivers/couchbase/"
+                },
+                {
+                    "name": "databend",
+                    "url": "https://dbimp.xoxo.sh/drivers/databend/"
+                },
+                {
+                    "name": "databricks",
+                    "url": "https://dbimp.xoxo.sh/drivers/databricks/"
+                },
+                {
+                    "name": "drill",
+                    "url": "https://dbimp.xoxo.sh/drivers/drill/"
+                },
+                {
+                    "name": "druid",
+                    "url": "https://dbimp.xoxo.sh/drivers/druid/"
+                },
+                {
+                    "name": "duckdbwasm",
+                    "url": "https://dbimp.xoxo.sh/sisters/duckdbwasm/"
+                },
+                {
+                    "name": "dynamodb",
+                    "url": "https://dbimp.xoxo.sh/drivers/dynamodb/"
+                },
+                {
+                    "name": "elasticsearch",
+                    "url": "https://dbimp.xoxo.sh/drivers/elasticsearch/"
+                },
+                {
+                    "name": "exasol",
+                    "url": "https://dbimp.xoxo.sh/drivers/exasol/"
+                },
+                {
+                    "name": "hive",
+                    "url": "https://dbimp.xoxo.sh/drivers/hive/"
+                },
+                {
+                    "name": "influxdb",
+                    "url": "https://dbimp.xoxo.sh/drivers/influxdb/"
+                },
+                {
+                    "name": "libsql",
+                    "url": "https://dbimp.xoxo.sh/drivers/libsql/"
+                },
+                {
+                    "name": "maxcompute",
+                    "url": "https://dbimp.xoxo.sh/drivers/maxcompute/"
+                },
+                {
+                    "name": "neo4j",
+                    "url": "https://dbimp.xoxo.sh/drivers/neo4j/"
+                },
+                {
+                    "name": "odbc",
+                    "url": "https://dbimp.xoxo.sh/sisters/odbc/"
+                },
+                {
+                    "name": "opensearch",
+                    "url": "https://dbimp.xoxo.sh/drivers/opensearch/"
+                },
+                {
+                    "name": "oracle",
+                    "url": "https://dbimp.xoxo.sh/sisters/oracle/"
+                },
+                {
+                    "name": "pinot",
+                    "url": "https://dbimp.xoxo.sh/drivers/pinot/"
+                },
+                {
+                    "name": "rqlite",
+                    "url": "https://dbimp.xoxo.sh/drivers/rqlite/"
+                },
+                {
+                    "name": "snowflake",
+                    "url": "https://dbimp.xoxo.sh/drivers/snowflake/"
+                },
+                {
+                    "name": "solr",
+                    "url": "https://dbimp.xoxo.sh/drivers/solr/"
+                },
+                {
+                    "name": "spanner",
+                    "url": "https://dbimp.xoxo.sh/drivers/spanner/"
+                },
+                {
+                    "name": "sqlite3wasm",
+                    "url": "https://dbimp.xoxo.sh/sisters/sqlite3wasm/"
+                },
+                {
+                    "name": "surrealdb",
+                    "url": "https://dbimp.xoxo.sh/drivers/surrealdb/"
+                },
+                {
+                    "name": "tablestore",
+                    "url": "https://dbimp.xoxo.sh/drivers/tablestore/"
+                },
+                {
+                    "name": "trino",
+                    "url": "https://dbimp.xoxo.sh/drivers/trino/"
                 }
             ]
         }
