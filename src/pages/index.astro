@@ -16,6 +16,9 @@ const logoSize = (file: string) => {
   return { width: Math.round(Number(box?.[1])), height: Math.round(Number(box?.[2])) };
 };
 
+// A title in text is about as tall as a wordmark (D11). A long name steps down so that it stays on one line.
+const nameSize = (name: string) => (name.length <= 10 ? "lg" : name.length <= 14 ? "md" : "sm");
+
 // The address that a card shows: the host, and the path when there is one (a package page).
 const shown = (url: string) => {
   const { host, pathname } = new URL(url);
@@ -93,7 +96,7 @@ const structured = {
                         {...logoSize(site.logo)}
                       />
                     ) : (
-                      <span class="name">{site.name}</span>
+                      <span class={`name name-${nameSize(site.name)}`}>{site.name}</span>
                     )}
                     <svg
                       class="external"
