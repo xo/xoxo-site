@@ -80,6 +80,14 @@ for (const url of expected) {
   if (!index.includes(`href="${url}"`)) problems.push(`index.html: no link to ${url}`);
 }
 
+// Every image is a logo, and has a text for those who do not see it (alt) and a title.
+for (const [tag] of index.matchAll(/<img\b[^>]*>/g)) {
+  if (!/\balt="[^"]+"/.test(tag))
+    problems.push(`index.html: an image has no alt text: ${tag.slice(0, 80)}`);
+  if (!/\btitle="[^"]+"/.test(tag))
+    problems.push(`index.html: an image has no title: ${tag.slice(0, 80)}`);
+}
+
 // Each logo of the data is a file of the site, and the page shows it.
 for (const group of data.groups) {
   for (const site of group.sites) {

@@ -11,7 +11,8 @@
                     "name": "usql",
                     "url": "https://usql.app",
                     "description": "A universal command-line client for SQL databases.",
-                    "logo": "usql.svg"
+                    "logo": "usql.svg",
+                    "logoStyle": "wordmark"
                 },
                 {
                     "name": "hail",
@@ -39,11 +40,12 @@
                     "name": "chromedp",
                     "url": "https://chromedp.dev",
                     "description": "Drive Chrome from Go over the Chrome DevTools Protocol. Automate a browser, scrape pages, run tests, and make screenshots and PDFs.",
-                    "logo": "chromedp.svg"
+                    "logo": "chromedp.svg",
+                    "logoStyle": "mark"
                 },
                 {
                     "name": "chromedp/examples",
-                    "url": "https://pkg.go.dev/github.com/chromedp/examples",
+                    "url": "https://chromedp.dev/guides/examples/",
                     "description": "Example programs for chromedp: scraping, screenshots, PDFs, network interception, forms and iframes."
                 },
                 {
@@ -99,13 +101,15 @@
                     "name": "zuzu",
                     "url": "https://zuzu.xoxo.sh",
                     "description": "Draw charts and diagrams from Vega, Vega-Lite, Mermaid and Graphviz DOT as SVG or PNG. Pure Go, with no cgo, browser or JavaScript runtime.",
-                    "logo": "zuzu.svg"
+                    "logo": "zuzu.svg",
+                    "logoStyle": "wordmark"
                 },
                 {
                     "name": "okage",
                     "url": "https://okage.xoxo.sh",
                     "description": "Pure Go 2D graphics. Render SVG and Lottie, write PDF, and lay out text and TeX math.",
-                    "logo": "okage.svg"
+                    "logo": "okage.svg",
+                    "logoStyle": "wordmark"
                 },
                 {
                     "name": "blitz-c",
@@ -116,7 +120,8 @@
                     "name": "magic",
                     "url": "https://magic.xoxo.sh",
                     "description": "A pure Go port of libmagic and binwalk-ng. It detects file and MIME types and extracts embedded files, with no cgo.",
-                    "logo": "magic.svg"
+                    "logo": "magic.svg",
+                    "logoStyle": "wordmark"
                 }
             ]
         },
@@ -129,7 +134,8 @@
                     "name": "ox",
                     "url": "https://ox.xoxo.sh",
                     "description": "A Go and TinyGo library for command-line flags, arguments and subcommands, with shell completion and config files.",
-                    "logo": "ox.svg"
+                    "logo": "ox.svg",
+                    "logoStyle": "mark"
                 },
                 {
                     "name": "rline",

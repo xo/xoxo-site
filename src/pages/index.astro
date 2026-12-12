@@ -1,5 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { data, sites } from "../data/sites";
 
 const title = "xoxo.sh: open-source, cross-platform development tools";
@@ -7,6 +9,13 @@ const description =
   "Documentation for open-source, cross-platform development tools: command-line tools, browser automation, databases and database drivers, documents and graphics, terminals and containers.";
 
 // Structured data, so that a search engine sees the page as a list of sites.
+// The size of a logo, from its SVG file, so that the page knows the shape of the image before it loads.
+const logoSize = (file: string) => {
+  const head = readFileSync(join(process.cwd(), "public/logos", file), "utf8").slice(0, 600);
+  const box = head.match(/viewBox="[\d.\s-]*?([\d.]+)\s+([\d.]+)"/);
+  return { width: Math.round(Number(box?.[1])), height: Math.round(Number(box?.[2])) };
+};
+
 // The address that a card shows: the host, and the path when there is one (a package page).
 const shown = (url: string) => {
   const { host, pathname } = new URL(url);
@@ -59,14 +68,33 @@ const structured = {
           <ul class="cards">
             {group.sites.map((site) => (
               <li>
-                <a class="card" href={site.url} target="_blank" rel="noopener noreferrer">
-                  {site.logo && (
-                    <span class="media">
-                      <img src={`/logos/${site.logo}`} alt="" width="240" height="72" />
-                    </span>
+                <a
+                  class:list={["card", site.logo && `has-${site.logoStyle}`]}
+                  href={site.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {site.logo && site.logoStyle === "mark" && (
+                    <img
+                      class="mark"
+                      src={`/logos/${site.logo}`}
+                      alt={`${site.name} logo`}
+                      title={site.name}
+                      {...logoSize(site.logo)}
+                    />
                   )}
                   <span class="card-head">
-                    <span class="name">{site.name}</span>
+                    {site.logo && site.logoStyle === "wordmark" ? (
+                      <img
+                        class="wordmark"
+                        src={`/logos/${site.logo}`}
+                        alt={`${site.name} logo`}
+                        title={site.name}
+                        {...logoSize(site.logo)}
+                      />
+                    ) : (
+                      <span class="name">{site.name}</span>
+                    )}
                     <svg
                       class="external"
                       viewBox="0 0 16 16"

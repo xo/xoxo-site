@@ -7,6 +7,9 @@ export type Site = {
   description?: string;
   // The file in public/logos/, for a project that has a logo.
   logo?: string;
+  // "wordmark": the logo has the name in it, so it takes the place of the title of the card.
+  // "mark": the logo is a symbol only. It floats at the top right, next to the title.
+  logoStyle?: "wordmark" | "mark";
 };
 
 export type Group = {

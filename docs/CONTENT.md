@@ -41,6 +41,7 @@ networks all read that file (D2). `src/data/sites.ts` only gives the file its ty
   The card shows the host and the path, so a package page reads
   `pkg.go.dev/github.com/xo/dburl`.
 
+- `logoStyle` is `wordmark` (the logo has the name in it, and takes the place of the title) or `mark` (a symbol that floats at the top right), see D10.
 - `logo` is optional: the name of a file in `public/logos/`, from the site of the
   project. Use an SVG that works on a dark and on a light background. The card
   shows it above the name. Add the file, then run `pnpm run og`: the picture for

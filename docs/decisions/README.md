@@ -25,3 +25,4 @@ A new decision gets the next number and a file of its own, named
 | [D7](D007-a-site-has-a-card-only-when-it-answers.md)                         | A site has a card only when it answers                         | Decided  |
 | [D8](D008-the-page-is-grouped-by-use-and-links-to-the-best-documentation.md) | The page is grouped by use and links to the best documentation | Decided  |
 | [D9](D009-dbtpl-is-shown-and-transit-is-with-the-terminal-projects.md)       | dbtpl is shown, and transit is with the terminal projects      | Decided  |
+| [D10](D010-a-wordmark-replaces-the-title-and-a-symbol-floats-right.md)       | A wordmark replaces the title, and a symbol floats right       | Decided  |
