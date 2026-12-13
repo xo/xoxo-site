@@ -28,3 +28,4 @@ A new decision gets the next number and a file of its own, named
 | [D10](D010-a-wordmark-replaces-the-title-and-a-symbol-floats-right.md)       | A wordmark replaces the title, and a symbol floats right        | Decided  |
 | [D11](D011-a-title-in-text-is-as-tall-as-a-wordmark.md)                      | A title in text is as tall as a wordmark                        | Decided  |
 | [D12](D012-the-database-cards-use-the-usql-icon-and-short-titles.md)         | The database cards use the usql icon, and some titles are short | Decided  |
+| [D13](D013-dbtpl-shows-the-usql-icon.md)                                     | dbtpl shows the usql icon                                       | Decided  |

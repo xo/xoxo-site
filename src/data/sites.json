@@ -22,7 +22,10 @@
                 {
                     "name": "dbtpl",
                     "url": "https://dbtpl.xoxo.sh",
-                    "description": "A command-line tool that writes idiomatic Go code for SQL databases, including PostgreSQL, MySQL, SQLite, Oracle and Microsoft SQL Server."
+                    "description": "A command-line tool that writes idiomatic Go code for SQL databases, including PostgreSQL, MySQL, SQLite, Oracle and Microsoft SQL Server.",
+                    "logo": "usql-icon.svg",
+                    "logoStyle": "mark",
+                    "logoName": "usql"
                 },
                 {
                     "name": "iv",
